@@ -1,0 +1,25 @@
+# Exercice 3 - Question 4 (Version 3 : N Files - X Producteurs - Y Consommateurs)
+# Syntaxe : java -cp bin Distributeur [N X Y]   (avec N >= 1, X >= 1 et Y >= N)
+
+## Depuis ce dossier (Exercice3/Version3)
+mkdir bin -Force | Out-Null
+javac -encoding UTF-8 -d bin *.java
+
+# Exécution avec les valeurs par défaut (N=2, X=3, Y=2)
+java -cp bin Distributeur
+
+# Exécution avec paramètres personnalisés (ex: 3 files, 5 producteurs, 4 consommateurs)
+java -cp bin Distributeur 3 5 4
+
+## Ou depuis le dossier racine TP22
+javac -encoding UTF-8 -d "Exercice3\Version3\bin" "Exercice3\Version3\*.java"
+java -cp "Exercice3\Version3\bin" Distributeur
+java -cp "Exercice3\Version3\bin" Distributeur 3 5 4
+
+
+
+## Ou en se plaçant dans Exercice3\Version3 :
+cd "Exercice3\Version3"
+javac -encoding UTF-8 -d bin *.java
+java -cp bin Distributeur
+java -cp bin Distributeur 3 5 4

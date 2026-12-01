@@ -1,0 +1,18 @@
+# Exercice 3 - Question 3 (Version 2 : interface Runnable)
+
+## Depuis ce dossier (Exercice3/Version2)
+mkdir bin -Force | Out-Null
+javac -encoding UTF-8 -d bin *.java
+java -cp bin Distributeur
+
+## Ou depuis le dossier racine TP22
+javac -encoding UTF-8 -d "Exercice3\Version2\bin" "Exercice3\Version2\*.java"
+java -cp "Exercice3\Version2\bin" Distributeur
+
+
+
+
+## Ou en se plaçant dans Exercice3\Version2 :
+cd "Exercice3\Version2"
+javac -encoding UTF-8 -d bin *.java
+java -cp bin Distributeur

@@ -1,0 +1,17 @@
+# Exercice 3 - Question 2.2 (Version 1 : héritage de Thread)
+
+## Depuis ce dossier (Exercice3/Version1)
+mkdir bin -Force | Out-Null
+javac -encoding UTF-8 -d bin *.java
+java -cp bin Distributeur
+
+## Ou depuis le dossier racine TP22
+javac -encoding UTF-8 -d "Exercice3\Version1\bin" "Exercice3\Version1\*.java"
+java -cp "Exercice3\Version1\bin" Distributeur
+
+
+
+## Ou en se plaçant dans Exercice3\Version1 :
+cd "Exercice3\Version1"
+javac -encoding UTF-8 -d bin *.java
+java -cp bin Distributeur
